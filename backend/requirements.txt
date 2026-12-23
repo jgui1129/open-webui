@@ -41,7 +41,7 @@ pypdf==4.2.0
 docx2txt==0.8
 python-pptx==0.6.23
 unstructured==0.14.0
-Markdown==3.6
+Markdown==3.8.1
 pypandoc==1.13
 pandas==2.2.2
 openpyxl==3.1.2
